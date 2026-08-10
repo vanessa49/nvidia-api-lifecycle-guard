@@ -1,0 +1,2 @@
+# Offline test dependency only. Runtime scripts use the Python standard library.
+pytest>=8,<9

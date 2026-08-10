@@ -1,0 +1,1 @@
+{"MODEL_ID":"example/conflict","DISCOVERY":{"advertised":"YES"},"CAPABILITY":{"endpoint_family":"LLM_CHAT","endpoint_path":"/v1/chat/completions"},"EVIDENCE":{"official_sources":[],"contradictions":["endpoint evidence differs"]}}

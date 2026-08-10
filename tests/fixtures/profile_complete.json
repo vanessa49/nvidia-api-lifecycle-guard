@@ -1,0 +1,8 @@
+{
+  "MODEL_ID": "example/chat",
+  "DISCOVERY": {"advertised": "YES", "discovery_source": "https://integrate.api.nvidia.com/v1/models", "retrieved_at": "2026-08-04T00:00:00Z"},
+  "CAPABILITY": {"endpoint_family": "LLM_CHAT", "endpoint_path": "/v1/chat/completions", "streaming": "YES", "multimodal": "NO"},
+  "REQUEST_PROFILE": {"documented_defaults": {"max_tokens": 64}, "recommended_parameters": {"reasoning_tokens": 128}, "minimum_practical_max_tokens": 32},
+  "REASONING_PROFILE": {"reasoning_supported": "YES", "reasoning_default": "YES", "reasoning_control_method": "reasoning", "reasoning_disable_value": "off", "reasoning_budget_parameter": "reasoning_tokens", "final_answer_fields": ["message.content"], "streaming_reasoning_fields": ["delta.reasoning_content"], "two_stage_generation_required": "NO"},
+  "EVIDENCE": {"official_sources": [], "source_timestamps": [], "contradictions": [], "confidence": "HIGH", "PROFILE_STATUS": "INCOMPLETE", "ttl_hours": 24}
+}

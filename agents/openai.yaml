@@ -1,0 +1,4 @@
+interface:
+  display_name: "NVIDIA API Lifecycle Guard"
+  short_description: "Audit and safely validate NVIDIA hosted API integrations"
+  default_prompt: "Use $nvidia-api-lifecycle-guard to audit this repository NVIDIA API calls without changing models."

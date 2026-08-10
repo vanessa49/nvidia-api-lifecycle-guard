@@ -1,0 +1,3 @@
+nvidia_models:
+  - acme/chat-current
+  - nvidia/embed-qa-4
